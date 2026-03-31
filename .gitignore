@@ -1,0 +1,9 @@
+# Gradle (legacy)
+/.gradle/
+/build/
+
+# Rust build artifacts
+atlas-id-parser/target/
+
+# wasm-pack output (rebuilt from source)
+atlas-id-parser/pkg/
